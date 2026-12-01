@@ -16,7 +16,7 @@ A pane needs your attention when any of these happens:
 
 - An agent in it has been working and then goes quiet.
 - A program in it rings the bell.
-- A program in it asks for a notification, with OSC 9, OSC 777 or `mightty ctl notify`.
+- A program in it asks for a notification, with OSC 9, OSC 777, OSC 99 or `mightty ctl notify`.
 - A command that ran for 10 seconds or more finishes. `notify-on-command-finish-after` sets the time, and `notify-on-command-finish = never` turns this off. Commands run with `mightty ctl run` or the MCP server don't count, since whoever ran them is waiting for the result.
 
 If you aren't looking at that pane, Mightty tells you in three places:

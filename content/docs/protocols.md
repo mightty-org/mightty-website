@@ -61,6 +61,7 @@ Input methods are supported. The text being composed is drawn at the cursor.
 
 - **OSC 52** lets a program copy to the clipboard and read from it, including over ssh. By default, copying is allowed and Mightty asks before a program reads the clipboard. The `clipboard-write` and `clipboard-read` settings change this.
 - **OSC 9 and OSC 777** notifications mark the pane as needing your attention. See [Agents and scripting](/docs/agents/).
+- **OSC 99** notifications can have a title and body, buttons, an urgency, no sound, a time after which they close, and a condition to show only when their pane isn't focused or can't be seen. They show even while Mightty is in front. Clicking one shows its pane. If the program asks, Mightty tells it about clicks, button presses and closing. The program can also close a notification, ask which are still showing, and ask what Mightty supports (`p=?`). A pane can show 10 notifications every 10 seconds and keep 16 showing, so output can't flood the screen. Clearing notifications with Clear All in Notification Center isn't reported to the program.
 
 ## Queries
 

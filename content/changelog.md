@@ -3,6 +3,18 @@ title: Changelog
 ---
 # Changelog
 
+## Version 0.7.0
+
+Released November 30, 2026. [Download Mightty 0.7.0](https://github.com/mightty-org/mightty/releases/download/v0.7.0/Mightty.dmg), or read the [release notes](https://github.com/mightty-org/mightty/releases/tag/v0.7.0) on GitHub.
+
+### Added
+
+- Several actions on one key, separated by `;`: `keybind = cmd+k=clear_screen; text:\x0c`. See [Key bindings](/docs/keybindings/#several-actions-on-one-key).
+- Keys pressed in turn, joined by `>`: `keybind = ctrl+a>c=new_tab`. A badge in the corner of the pane shows the keys pressed so far. See [Key bindings](/docs/keybindings/#keys-pressed-in-turn).
+- Key tables: sets of bindings that are on until <kbd>Escape</kbd>, such as arrow keys that resize splits. Bind keys in a table as `resize/left=resize_split:left,10`, and switch to it with `key_table:resize`. See [Key bindings](/docs/keybindings/#key-tables).
+- `catch_all` binds every key a table leaves unbound: `resize/catch_all=end_key_table` leaves the table on any other key. See [Key bindings](/docs/keybindings/#keys-left-unbound).
+- Desktop notifications with a title and body, buttons, an urgency, no sound, and a time after which they close (OSC 99). Programs can be told when you click one, press a button or close it. See [Protocols](/docs/protocols/#clipboard-and-notifications).
+
 ## Version 0.6.0
 
 Released November 24, 2026. [Download Mightty 0.6.0](https://github.com/mightty-org/mightty/releases/download/v0.6.0/Mightty.dmg), or read the [release notes](https://github.com/mightty-org/mightty/releases/tag/v0.6.0) on GitHub.
